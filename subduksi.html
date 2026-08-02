@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zona Subduksi | LITHOSPHARE</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script type="module"
+src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+🌋 LITHOSPHARE
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Beranda</a></li>
+
+<li><a href="subduksi.html">Zona Subduksi</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section style="padding-top:140px;width:90%;margin:auto;">
+
+<h1 style="font-size:48px;text-align:center;">
+
+🌏 Zona Subduksi
+
+</h1>
+
+<p style="text-align:center;margin-top:15px;">
+
+Model 3D Interaktif Zona Subduksi
+
+</p>
+
+<br><br>
+
+<model-viewer
+    id="subduction-model"
+    src="models/subduksi.glb"
+    alt="Model Zona Subduksi"
+    camera-controls
+    touch-action="pan-y"
+    ar
+    ar-modes="scene-viewer webxr quick-look"
+    shadow-intensity="1"
+    exposure="1.2"
+    camera-orbit="0deg 75deg 105%"
+    field-of-view="30deg"
+    style="width:100%;height:650px;background:#111827;border-radius:25px;">
+
+<!-- 1. VOLCANIC ARC -->
+<button
+    class="Hotspot"
+    slot="hotspot-1"
+    data-position="0.28m 0.30m -0.10m"
+    data-normal="0m 0m 1m"
+    data-title="Volcanic Arc"
+    data-text="Busur gunung api merupakan rangkaian gunung api yang terbentuk sejajar dengan zona subduksi akibat naiknya magma hasil peleburan sebagian mantel di atas lempeng yang menunjam (Hamilton, 1979).">
+    📍
+</button>
+
+<!-- 2. VOLCANO -->
+<button
+    class="Hotspot"
+    slot="hotspot-2"
+    data-position="0.67m 0.30m 0.15m"
+    data-normal="0m 0m 1m"
+    data-title="Volcano"
+    data-text="Gunung api adalah bentang alam yang terbentuk dari akumulasi lava, material piroklastik, dan hasil erupsi lainnya di sekitar pusat keluarnya magma (Anaperta, 2015).">
+    📍
+</button>
+
+<!-- 3. CONTINENTAL PLATE -->
+<button
+    class="Hotspot"
+    slot="hotspot-3"
+    data-position="0.85m 0.03m 0.18m"
+    data-normal="0m 0m 1m"
+    data-title="Continental Plate"
+    data-text="Lempeng benua merupakan bagian litosfer yang relatif lebih ringan dibandingkan lempeng samudra. Lempeng benua memiliki ketebalan lebih besar dan massa jenis lebih rendah sehingga cenderung tetap berada di bagian atas saat terjadi subduksi (Katili, 1963; Tarbuck et al., 2020).">
+    📍
+</button>
+
+<!-- 4. MAGMA CHAMBER -->
+<button
+    class="Hotspot"
+    slot="hotspot-4"
+    data-position="0.80m -0.13m 0.19m"
+    data-normal="0m 0m 1m"
+    data-title="Magma Chamber"
+    data-text="Dapur magma adalah tempat penampungan sementara magma di bawah permukaan sebelum bergerak melalui rekahan menuju kawah atau saluran erupsi (Cas &amp; Wright, 1987).">
+    📍
+</button>
+
+<!-- 5. SUBDUCTION ZONE -->
+<button
+    class="Hotspot"
+    slot="hotspot-5"
+    data-position="0.43m -0.40m 0.19m"
+    data-normal="0m 0m 1m"
+    data-title="Subduction Zone"
+    data-text="Zona subduksi merupakan daerah pertemuan dua lempeng tektonik ketika salah satu lempeng bergerak ke bawah lempeng lainnya. Zona ini menjadi sumber aktivitas gempa dan vulkanisme (Katili, 1975).">
+    📍
+</button>
+
+<!-- 6. ASTHENOSPHERE -->
+<button
+    class="Hotspot"
+    slot="hotspot-6"
+    data-position="-0.60m -0.53m 0.19m"
+    data-normal="0m 0m 1m"
+    data-title="Asthenosphere"
+    data-text="Astenosfer adalah bagian mantel atas yang bersifat plastis sehingga memungkinkan lempeng-lempeng litosfer bergerak di atasnya (Turcotte &amp; Schubert, 2014).">
+    📍
+</button>
+
+<!-- 7. OCEANIC PLATE -->
+<button
+    class="Hotspot"
+    slot="hotspot-7"
+    data-position="-0.98m -0.17m 0.19m"
+    data-normal="0m 0m 1m"
+    data-title="Oceanic Plate"
+    data-text="Lempeng samudra tersusun oleh kerak samudra dan mantel litosfer. Karena lebih rapat dibandingkan lempeng benua, lempeng ini cenderung menunjam pada batas konvergen (Press &amp; Siever, 2001).">
+    📍
+</button>
+
+<!-- 8. SUBMARINE VOLCANO -->
+<button
+    class="Hotspot"
+    slot="hotspot-8"
+    data-position="-0.63m -0.02m 0.19m"
+    data-normal="0m 0m 1m"
+    data-title="Submarine Volcano"
+    data-text="Gunung api bawah laut terbentuk akibat keluarnya magma melalui dasar samudra, umumnya pada zona pemekaran atau subduksi (Tarbuck et al., 2020).">
+    📍
+</button>
+
+<!-- 9. VOLCANIC ISLAND -->
+<button
+    class="Hotspot"
+    slot="hotspot-9"
+    data-position="-0.76m 0.15m 0.19m"
+    data-normal="0m 0m 1m"
+    data-title="Volcanic Island"
+    data-text="Pulau vulkanik terbentuk akibat akumulasi material hasil erupsi gunung api bawah laut yang terus berkembang hingga muncul di atas permukaan laut (Sigurdsson et al., 2015).">
+    📍
+</button>
+
+<!-- 10. OCEAN TRENCH -->
+<button
+    class="Hotspot"
+    slot="hotspot-10"
+    data-position="-0.13m 0.09m -0.45m"
+    data-normal="0m 0m 1m"
+    data-title="Ocean Trench"
+    data-text="Palung samudra merupakan cekungan memanjang di dasar laut yang terbentuk pada batas konvergen sebagai lokasi awal penunjaman lempeng samudra (Kearey et al., 2009).">
+    📍
+</button>
+
+</model-viewer>
+
+<div id="model-loading" class="model-loading">
+    <div class="model-spinner"></div>
+    <p>Memuat model 3D...</p>
+</div>
+
+<button id="reset-view" class="reset-view">
+    ↻ Reset Tampilan
+</button>
+
+<div id="popup" class="popup">
+
+<h2 id="popup-title"></h2>
+
+<p id="popup-text"></p>
+
+<button onclick="closePopup()">Tutup</button>
+
+</div>
+
+<br><br>
+
+<div class="menu">
+
+<div class="card">
+
+<h2>📱 Scan AR</h2>
+
+<img src="qr/subduksi.png" width="300">
+
+</div>
+
+<div class="card">
+
+<h2>🎥 Video</h2>
+
+<video controls width="100%">
+
+    <source src="videos/subduksi.mp4" type="video/mp4">
+
+    Browser Anda tidak mendukung video.
+
+</video>
+
+<div class="video-source">
+    🎬
+    <a href="https://youtu.be/ks4Qh4tIhy8?si=qXsEGBvAfehiq4I7"
+       target="_blank"
+       rel="noopener noreferrer">
+        Subduction Zones | Mike Sammartano
+    </a>
+</div>
+
+</div>
+
+</div>
+
+<!-- DAFTAR PUSTAKA ZONA SUBDUKSI -->
+<div class="card subduction-reference-card">
+
+    <h2>📚 Daftar Pustaka</h2>
+
+    <div class="subduction-bibliography">
+
+        <p>
+            Cas, R. A. F., &amp; Wright, J. V. (1987).
+            <i>Volcanic successions: Modern and ancient—A geological approach
+            to processes, products, and successions</i>.
+            Allen &amp; Unwin.
+        </p>
+
+        <p>
+            Hamilton, W. B. (1979).
+            <i>Tectonics of the Indonesian region</i>
+            (U.S. Geological Survey Professional Paper 1078).
+            U.S. Geological Survey.
+            https://doi.org/10.3133/pp1078
+        </p>
+
+        <p>
+            Katili, J. A. (1975).
+            Volcanism and plate tectonics in the Indonesian island arcs.
+            <i>Tectonophysics, 26</i>(3–4), 165–188.
+            https://doi.org/10.1016/0040-1951(75)90088-8
+        </p>
+
+        <p>
+            Kearey, P., Klepeis, K. A., &amp; Vine, F. J. (2009).
+            <i>Global tectonics</i> (3rd ed.).
+            Wiley-Blackwell.
+        </p>
+
+        <p>
+            Press, F., &amp; Siever, R. (2001).
+            <i>Understanding Earth</i> (3rd ed.).
+            W. H. Freeman.
+        </p>
+
+        <p>
+            Sigurdsson, H., Houghton, B., McNutt, S. R.,
+            Rymer, H., &amp; Stix, J. (Eds.). (2015).
+            <i>The encyclopedia of volcanoes</i> (2nd ed.).
+            Academic Press.
+        </p>
+
+        <p>
+            Tarbuck, E. J., Lutgens, F. K., Tasa, D. G.,
+            &amp; Linneman, S. R. (2020).
+            <i>Earth: An introduction to physical geology</i>
+            (13th ed.).
+            Pearson.
+        </p>
+
+        <p>
+            Turcotte, D. L., &amp; Schubert, G. (2014).
+            <i>Geodynamics</i> (3rd ed.).
+            Cambridge University Press.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 LITHOSPHARE — Media Pembelajaran Geografi
+        </p>
+
+    </footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

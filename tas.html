@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kit Geologi | LITHOSPHARE</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script type="module"
+src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+🌋 LITHOSPHARE
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Beranda</a></li>
+
+<li><a href="tas.html">Kit Geologi</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section style="padding-top:140px;width:90%;margin:auto;">
+
+<h1 style="font-size:48px;text-align:center;">
+
+🎒 Kit Geologi
+
+</h1>
+
+<p style="text-align:center;margin-top:15px;">
+
+Geological Fieldwork Equipment 3D Model
+
+</p>
+
+<br><br>
+
+<model-viewer
+    id="kit-geologi-model"
+    src="models/kit-geologi.glb"
+    alt="Model 3D Kit Geologi"
+    camera-controls
+    touch-action="pan-y"
+    ar
+    ar-modes="scene-viewer webxr quick-look"
+    shadow-intensity="1"
+    exposure="1.2"
+    camera-orbit="0deg 75deg 105%"
+    field-of-view="30deg"
+    style="width:100%;height:650px;background:#111827;border-radius:25px;">
+
+<!-- 1. MUNSELL SOIL COLOR -->
+<button
+    class="Hotspot"
+    slot="hotspot-1"
+    data-position="-0.4081529166172183m 0.04773595907778927m 0.014160753005266535m"
+    data-normal="0.08381234436240025m 0.1843264191587644m 0.9792850770498782m"
+    data-title="Munsell Soil Color"
+    data-text="Munsell Soil Color atau Buku Saku Tanah adalah buku petunjuk sifat tanah karena warna tanah dipengaruhi oleh kandungan bahan organik, kondisi drainase, dan senyawa besi di dalamnya (Hardjowigeno, 1992).">
+    📍
+</button>
+
+<!-- 2. GEOLOGICAL MAP -->
+<button
+    class="Hotspot"
+    slot="hotspot-2"
+    data-position="0.3028407979937051m 0.2270820317397957m -0.05840569369535009m"
+    data-normal="0.17577055204674236m 0.007114279528882193m 0.9844054551148974m"
+    data-title="Geological Map"
+    data-text="Peta geologi menyajikan sebaran satuan batuan, struktur geologi, serta informasi geologi lainnya sebagai dasar interpretasi kondisi wilayah (Badan Geologi, 2017).">
+    📍
+</button>
+
+<!-- 3. GEOLOGICAL COMPASS -->
+<button
+    class="Hotspot"
+    slot="hotspot-3"
+    data-position="-0.46850580597404234m -0.20461402114721428m 0.10071202471747398m"
+    data-normal="0.1950106760379471m 0.6151266859922402m 0.7639306227737089m"
+    data-title="Geological Compass"
+    data-text="Alat pengukur kedudukan unsur struktur geologi (seperti arah kemiringan atau strike-dip batuan) serta menentukan arah dan besar sudut lereng di lapangan (Askin dkk., 2020).">
+    📍
+</button>
+
+<!-- 4. ROCK HAMMER -->
+<button
+    class="Hotspot"
+    slot="hotspot-4"
+    data-position="0.16m 0.08m 0.21m"
+    data-normal="0m 0m 1m"
+    data-title="Rock Hammer (Palu Geologi)"
+    data-text="Palu geologi digunakan untuk mengambil sampel batuan, mengamati permukaan segar batuan, serta membantu identifikasi karakteristik litologi di lapangan (Compton, 1985).">
+    📍
+</button>
+
+<!-- 5. HANDHELD GPS -->
+<button
+    class="Hotspot"
+    slot="hotspot-5"
+    data-position="-0.2568286145544975m -0.29638504008064137m 0.3517628999815985m"
+    data-normal="-0.1053699908468544m 0.32257953043090565m 0.9406591367631053m"
+    data-title="Handheld GPS"
+    data-text="GPS genggam adalah alat navigasi genggam ringkas dan tahan air dengan ketepatan 3–10 meter yang berfungsi menentukan koordinat lokasi serta ketinggian sampel di lapangan. GPS genggam dimanfaatkan untuk menentukan koordinat lokasi, elevasi, serta merekam titik pengamatan selama survei lapangan (Dent, 1999). Perangkat ini dirancang khusus untuk penggunaan di lapangan karena memiliki bobot yang ringan, mudah dibawa, serta didukung daya tahan baterai yang relatif lama.">
+    📍
+</button>
+
+<!-- 6. LUP -->
+<button
+    class="Hotspot"
+    slot="hotspot-6"
+    data-position="-0.10838507247589832m -0.334560702119986m 0.4546884856620568m"
+    data-normal="-0.010373523015815733m 0.5489919637804126m 0.835763252198113m"
+    data-title="LUP"
+    data-text="Lup atau kaca pembesar digunakan untuk memperbesar kenampakan mineral dan tekstur batuan sehingga memudahkan identifikasi sampel di lapangan (Tucker, 2011).">
+    📍
+</button>
+
+<!-- 7. HCL 10% -->
+<button
+    class="Hotspot"
+    slot="hotspot-7"
+    data-position="0.028042873276264015m -0.4468794163065408m 0.5110156164046371m"
+    data-normal="0.09312260205740067m 0.006433364018716707m 0.9956338648386072m"
+    data-title="HCl 10%"
+    data-text="Larutan HCl 10% atau asam klorida digunakan untuk menguji keberadaan mineral karbonat, terutama kalsit, melalui reaksi pembentukan gelembung atau efervesen (Boggs, 2012).">
+    📍
+</button>
+
+</model-viewer>
+
+<div id="model-loading" class="model-loading">
+    <div class="model-spinner"></div>
+    <p>Memuat model 3D...</p>
+</div>
+
+<button id="reset-view" class="reset-view">
+    ↻ Reset Tampilan
+</button>
+
+<div id="popup" class="popup">
+
+<h2 id="popup-title"></h2>
+
+<p id="popup-text"></p>
+
+<button onclick="closePopup()">Tutup</button>
+
+</div>
+
+<br><br>
+
+<div class="kit-page-layout">
+
+    <!-- =========================
+         KOLOM KIRI
+    ========================== -->
+    <div class="kit-left-column">
+
+        <!-- CARD SCAN AR -->
+        <div class="card qr-card">
+
+            <h2>📱 Scan AR</h2>
+
+            <img
+                src="qr/kit-geologi.png"
+                alt="QR Marker AR Kit Geologi"
+                class="kit-qr-image">
+
+        </div>
+
+
+        <!-- CARD DAFTAR PUSTAKA -->
+        <div class="card reference-card">
+
+            <h2>📚 Daftar Pustaka</h2>
+
+            <div class="bibliography-list">
+
+                <p>
+                    Badan Geologi. (2017).
+                    <i>Peta geologi Indonesia</i>.
+                    Kementerian Energi dan Sumber Daya Mineral.
+                </p>
+
+                <p>
+                    Boggs, S., Jr. (2012).
+                    <i>Principles of sedimentology and stratigraphy</i>
+                    (5th ed.). Pearson.
+                </p>
+
+                <p>
+                    Compton, R. R. (1985).
+                    <i>Geology in the field</i>.
+                    John Wiley &amp; Sons.
+                </p>
+
+                <p>
+                    Dent, B. D. (1999).
+                    <i>Cartography: Thematic map design</i>
+                    (5th ed.). WCB/McGraw-Hill.
+                </p>
+
+                <p>
+                    Hardjowigeno, S. (1992).
+                    <i>Ilmu tanah</i> (Edisi ke-3).
+                    PT Mediyatama Sarana Perkasa.
+                </p>
+
+                <p>
+                    Tucker, M. E. (2011).
+                    <i>Sedimentary rocks in the field: A practical guide</i>
+                    (4th ed.). Wiley-Blackwell.
+                </p>
+
+                <p>
+                    Wahyuni, A., Fuadi, N., Zelviani, S., Ayu, D.,
+                    Aminah, Azyurah, Z., &amp; Nur, F. (2019).
+                    Pengukuran strike dan dip di Desa Padaelo’,
+                    Kecamatan Mallawa, Kabupaten Maros, Sulawesi Selatan.
+                    <i>JFT: Jurnal Fisika dan Terapannya, 6</i>(1), 89–93.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         KOLOM KANAN
+    ========================== -->
+    <div class="card equipment-summary kit-equipment-card">
+
+        <h2>🧰 Geological Field Equipment</h2>
+
+        <p class="equipment-intro">
+            Klik pin pada model 3D untuk mempelajari fungsi setiap perlengkapan
+            yang digunakan dalam kegiatan lapangan geologi
+        </p>
+
+        <div class="equipment-items">
+
+            <div class="equipment-item">
+                <span>🎨</span>
+
+                <div>
+                    <h3>Munsell Soil Color</h3>
+                    <p>
+                        Mengidentifikasi warna tanah secara standar
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="equipment-item">
+                <span>🗺️</span>
+
+                <div>
+                    <h3>Geological Map</h3>
+                    <p>
+                        Menunjukkan persebaran batuan dan struktur geologi
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="equipment-item">
+                <span>🧭</span>
+
+                <div>
+                    <h3>Geological Compass</h3>
+                    <p>
+                        Mengukur arah, jurus, dan kemiringan batuan
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="equipment-item">
+                <span>🔨</span>
+
+                <div>
+                    <h3>Rock Hammer</h3>
+                    <p>
+                        Membuka batuan dan mengambil sampel lapangan
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="equipment-item">
+                <span>📍</span>
+
+                <div>
+                    <h3>Handheld GPS</h3>
+                    <p>
+                        Mencatat koordinat dan lokasi pengamatan
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="equipment-item">
+                <span>🔍</span>
+
+                <div>
+                    <h3>Lup</h3>
+                    <p>
+                        Mengamati mineral dan tekstur batuan
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="equipment-item">
+                <span>🧪</span>
+
+                <div>
+                    <h3>HCl 10%</h3>
+                    <p>
+                        Menguji keberadaan mineral karbonat
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+ </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 LITHOSPHARE — Media Pembelajaran Geografi
+        </p>
+
+    </footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

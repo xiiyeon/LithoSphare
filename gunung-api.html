@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gunung Api | LITHOSPHARE</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script type="module"
+src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+🌋 LITHOSPHARE
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Beranda</a></li>
+
+<li><a href="gunung-api.html">Gunung Api</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section style="padding-top:140px;width:90%;margin:auto;">
+
+<h1 style="font-size:48px;text-align:center;">
+
+🌋 Gunung Api
+
+</h1>
+
+<p style="text-align:center;margin-top:15px;">
+
+Volcano Cross-Section 3D Model
+
+</p>
+
+<br><br>
+
+<model-viewer
+    id="volcano-model"
+    src="models/volcano.glb"
+    alt="Gunung Api"
+    camera-controls
+    touch-action="pan-y"
+    ar
+    ar-modes="scene-viewer webxr quick-look"
+    shadow-intensity="1"
+    exposure="1.2"
+    camera-orbit="0deg 75deg 105%"
+    field-of-view="30deg"
+    style="width:100%;height:650px;background:#111827;border-radius:25px;">
+
+<!-- 1. SUMMIT CRATER -->
+<button
+    class="Hotspot"
+    slot="hotspot-1"
+    data-position="0m 0.42m 0.14m"
+    data-normal="0m 1m 0m"
+    data-title="Summit Crater"
+    data-text="Kawah puncak merupakan cekungan di bagian atas gunung api yang terbentuk sebagai jalur keluarnya magma, gas vulkanik, dan material hasil erupsi (Bogie & Mackenzie, 1998). Pada beberapa gunung api, seperti Gunung Semeru, kawah puncaknya dikenal sebagai Kawah Jonggring Saloko.">
+    📍
+</button>
+
+<!-- 2. MAIN VEIN / CONDUIT -->
+<button
+    class="Hotspot"
+    slot="hotspot-2"
+    data-position="-0.035m 0.30m 0.15m"
+    data-normal="0m 0m 1m"
+    data-title="Main Vein (Conduit)"
+    data-text="Conduit atau pipa kepundan utama merupakan jalur yang menghubungkan dapur magma dengan kawah sehingga magma dapat bergerak menuju permukaan saat erupsi (Sigurdsson et al., 2015).">
+    📍
+</button>
+
+<!-- 3. LAVA LAYERS -->
+<button
+    class="Hotspot"
+    slot="hotspot-3"
+    data-position="0.20m 0.11m 0.17m"
+    data-normal="0m 0m 1m"
+    data-title="Lava Layers"
+    data-text="Lapisan lava terbentuk dari aliran magma yang mencapai permukaan kemudian mendingin dan membeku secara berulang sehingga membangun tubuh gunung api (Best, 2003).">
+    📍
+</button>
+
+<!-- 4. SIDE INTRUSION -->
+<button
+    class="Hotspot"
+    slot="hotspot-4"
+    data-position="0.16m -0.20m 0.18m"
+    data-normal="0m 0m 1m"
+    data-title="Side Intrusion"
+    data-text="Intrusi samping terjadi ketika sebagian magma menyusup ke rekahan batuan di sekitar saluran utama tanpa mencapai permukaan bumi (Winter, 2010).">
+    📍
+</button>
+
+<!-- 5. ASH AND PYROCLASTIC LAYERS -->
+<button
+    class="Hotspot"
+    slot="hotspot-5"
+    data-position="0.20m 0.0m 0.18m"
+    data-normal="0m 0m 1m"
+    data-title="Ash and Pyroclastic Layers"
+    data-text="Lapisan piroklastik tersusun atas abu vulkanik dan fragmen batuan hasil letusan eksplosif yang terendapkan di sekitar gunung api (Fisher & Schmincke, 1984). Lapisan ini dapat berupa endapan abu, lapili, dan bom vulkanik yang membentuk bagian tubuh gunung api (Bronto, 2013).">
+    📍
+</button>
+
+<!-- 6. BEDROCK -->
+<button
+    class="Hotspot"
+    slot="hotspot-6"
+    data-position="-0.31m -0.25m 0.15m"
+    data-normal="0m 0m 1m"
+    data-title="Bedrock"
+    data-text="Bedrock atau batuan dasar adalah batuan padat yang menjadi fondasi geologi suatu wilayah dan berada di bawah lapisan tanah maupun endapan permukaan (Tarbuck et al., 2020).">
+    📍
+</button>
+
+<!-- 7. MAGMA CHAMBER -->
+<button
+    class="Hotspot"
+    slot="hotspot-7"
+    data-position="0.025m -0.30m 0.18m"
+    data-normal="0m 0m 1m"
+    data-title="Magma Chamber"
+    data-text="Dapur magma merupakan ruang penampungan magma di bawah gunung api yang menjadi sumber material sebelum dialirkan ke saluran erupsi (Cas & Wright, 1987).">
+    📍
+</button>
+
+</model-viewer>
+
+<div id="model-loading" class="model-loading">
+    <div class="model-spinner"></div>
+    <p>Memuat model 3D...</p>
+</div>
+
+<button id="reset-view" class="reset-view">
+    ↻ Reset Tampilan
+</button>
+
+<div id="popup" class="popup">
+
+<h2 id="popup-title"></h2>
+
+<p id="popup-text"></p>
+
+<button onclick="closePopup()">Tutup</button>
+
+</div>
+
+<br><br>
+
+<div class="menu">
+
+<div class="card">
+
+<h2>📱 Scan AR</h2>
+
+<img src="qr/gunung.png" width="300">
+
+</div>
+
+<div class="card">
+
+<h2>🎥 Video</h2>
+
+<video controls width="100%">
+
+    <source src="videos/gunung-api.mp4" type="video/mp4">
+
+    Browser Anda tidak mendukung video.
+
+</video>
+
+<div class="video-source">
+    🎬
+    <a href="https://www.youtube.com/watch?v=lAmqsMQG3RM&t"
+       target="_blank"
+       rel="noopener noreferrer">
+        Volcano | The Dr. Binocs Show
+    </a>
+</div>
+
+</div>
+
+</div>
+
+<!-- DAFTAR PUSTAKA GUNUNG API -->
+<div class="card volcano-reference-card">
+
+    <h2>📚 Daftar Pustaka</h2>
+
+    <div class="volcano-bibliography">
+
+        <p>
+            Best, M. G. (2003).
+            <i>Igneous and metamorphic petrology</i> (2nd ed.).
+            Blackwell Science.
+        </p>
+
+        <p>
+            Bogie, I., &amp; Mackenzie, K. M. (1998).
+            The application of a volcanic facies model to an andesitic
+            stratovolcano-hosted geothermal system at Wayang Windu,
+            Java, Indonesia.
+            <i>Proceedings of the 20th New Zealand Geothermal Workshop</i>,
+            265–276.
+        </p>
+
+        <p>
+            Bronto, S. (2013).
+            <i>Geologi gunung api purba</i> (Edisi ke-2).
+            Badan Geologi.
+        </p>
+
+        <p>
+            Cas, R. A. F., &amp; Wright, J. V. (1987).
+            <i>Volcanic successions: Modern and ancient—A geological
+            approach to processes, products, and successions</i>.
+            Allen &amp; Unwin.
+        </p>
+
+        <p>
+            Fisher, R. V., &amp; Schmincke, H.-U. (1984).
+            <i>Pyroclastic rocks</i>.
+            Springer-Verlag.
+            https://doi.org/10.1007/978-3-642-74864-6
+        </p>
+
+        <p>
+            Sigurdsson, H., Houghton, B., McNutt, S. R.,
+            Rymer, H., &amp; Stix, J. (Eds.). (2015).
+            <i>The encyclopedia of volcanoes</i> (2nd ed.).
+            Academic Press.
+        </p>
+
+        <p>
+            Tarbuck, E. J., Lutgens, F. K., &amp; Linneman, S. R. (2020).
+            <i>Earth: An introduction to physical geology</i> (13th ed.).
+            Pearson.
+        </p>
+
+        <p>
+            Winter, J. D. (2010).
+            <i>Principles of igneous and metamorphic petrology</i>
+            (2nd ed.).
+            Pearson Prentice Hall.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 LITHOSPHARE — Media Pembelajaran Geografi
+        </p>
+
+    </footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

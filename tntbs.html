@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TNTBS | LITHOSPHARE</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script type="module"
+src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+🌋 LITHOSPHARE
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Beranda</a></li>
+
+<li><a href="tntbs.html">TNTBS</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section style="padding-top:140px;width:90%;margin:auto;">
+
+<h1 style="font-size:48px;text-align:center;">
+
+🗺️ Taman Nasional Bromo Tengger Semeru
+
+</h1>
+
+<p style="text-align:center;margin-top:15px;">
+
+Geomorfologi Kawasan Bromo Tengger Semeru
+
+</p>
+
+<br><br>
+
+<model-viewer
+    id="tntbs-model"
+    src="models/tntbs.glb"
+    alt="Model Taman Nasional Bromo Tengger Semeru"
+    camera-controls
+    touch-action="pan-y"
+    ar
+    ar-modes="scene-viewer webxr quick-look"
+    shadow-intensity="1"
+    exposure="1.2"
+    camera-orbit="0deg 75deg 105%"
+    field-of-view="30deg"
+    style="width:100%;height:650px;background:#111827;border-radius:25px;">
+
+<!-- 1. MORFOLOGI KALDERA TENGGER -->
+<button
+    class="Hotspot"
+    slot="hotspot-1"
+    data-position="-0.15m 0.04m 0.02m"
+    data-normal="0m 1m 0m"
+    data-title="Morfologi Kaldera Tengger"
+    data-text="Kaldera Tengger merupakan kompleks gunung api dengan bentang alam berupa cekungan kaldera, dinding kaldera, dasar kaldera, serta kerucut-kerucut gunung api pascakaldera. Perkembangan morfologi kawasan ini dipengaruhi oleh aktivitas vulkanik yang membentuk berbagai satuan bentuk lahan, termasuk Gunung Bromo dan kerucut vulkanik lainnya (Ratdomopurbo & Verry, 2023). Kawasan Kaldera Tengger juga mencakup Laut Pasir serta Gunung Bromo, Gunung Batok, Gunung Widodaren, Gunung Kursi, dan Gunung Watangan (Bachri et al., 2015).">
+    📍
+</button>
+
+<!-- 2. PUNCAK MAHAMERU -->
+<button
+    class="Hotspot"
+    slot="hotspot-2"
+    data-position="0.33433743572778263m 0.09666256346015101m -0.37611100680000664m"
+    data-normal="0.2782757772399432m 0.9261688021636055m 0.2545072527460418m"
+    data-title="Puncak Mahameru"
+    data-text="3.676 meter di atas permukaan laut (mdpl).">
+    📍
+</button>
+
+<!-- 3. A: BROMO RIDGE RESORT -->
+<button
+    class="Hotspot"
+    slot="hotspot-3"
+    data-position="-0.018894299660521252m 0.019759807507435223m 0.042715578297104706m"
+    data-normal="0.43799211409394484m 0.874793854508301m 0.20711982064985018m"
+    data-title="Bromo Ridge Resort"
+    data-text="Lokasi resort Jenandra dalam cerita, yaitu Bromo Ridge Resort. Pin menunjukkan area toilet di sekitar lobi resort, tempat tas Jansport milik Jenandra dan Naufan tertukar.">
+    📍
+</button>
+
+<!-- 4. B: HOMESTAY ROMBONGAN KKL -->
+<button
+    class="Hotspot"
+    slot="hotspot-4"
+    data-position="0.23874653073630647m -0.0399000152743314m 0.2905403307598964m"
+    data-normal="0.021324045019789965m 0.9389294980088095m 0.34344822444281015m"
+    data-title="Homestay Rombongan KKL"
+    data-text="Lokasi homestay rombongan Kuliah Kerja Lapangan di kawasan Ngadas, Kecamatan Poncokusumo, Kabupaten Malang.">
+    📍
+</button>
+
+<!-- 5. X: GOA WIDODAREN -->
+<button
+    class="Hotspot"
+    slot="hotspot-5"
+    data-position="-0.18m 0.04m 0.06m"
+    data-normal="0m 1m 0m"
+    data-title="Goa Widodaren"
+    data-text="Lokasi penggalian rekahan dalam cerita. Area ini digambarkan sebagai zona rekahan dan kelemahan batuan vulkanik.">
+    📍
+</button>
+
+<!-- 6. Y: PIN TANPA POPUP -->
+<button
+    class="Hotspot"
+    slot="hotspot-6"
+    data-position="0.12879428195297749m -0.03760465190103046m 0.06768853905090899m"
+    data-normal="0.6329007197587396m 0.7718722644651835m -0.060414288692818015m"
+    aria-label="Titik Y">
+    📍
+</button>
+
+</model-viewer>
+
+<div id="model-loading" class="model-loading">
+    <div class="model-spinner"></div>
+    <p>Memuat model 3D...</p>
+</div>
+
+<button id="reset-view" class="reset-view">
+    ↻ Reset Tampilan
+</button>
+
+<div id="popup" class="popup">
+
+<h2 id="popup-title"></h2>
+
+<p id="popup-text"></p>
+
+<button onclick="closePopup()">Tutup</button>
+
+</div>
+
+<br><br>
+
+<div class="menu">
+
+<div class="card">
+
+<h2>📱 Scan AR</h2>
+
+<img src="qr/tntbs.png" width="300">
+
+</div>
+
+<div class="card zoom-card">
+
+    <h2>🏔️ Kaldera Tengger–Bromo</h2>
+
+    <div class="zoom-toolbar">
+        <button id="zoom-in" type="button">＋</button>
+        <button id="zoom-out" type="button">−</button>
+        <button id="zoom-reset" type="button">Reset</button>
+    </div>
+
+    <div id="kaldera-frame" class="zoom-frame">
+        <img
+            id="kaldera-image"
+            src="images/tntbs.png"
+            alt="Kaldera Tengger–Bromo"
+            draggable="false">
+    </div>
+
+    <p class="zoom-hint">
+        Scroll untuk zoom, lalu klik dan drag untuk menggeser gambar
+    </p>
+
+</div>
+
+</div>
+
+</section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 LITHOSPHARE — Media Pembelajaran Geografi
+        </p>
+
+    </footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
