@@ -13,31 +13,12 @@
 <script type="module"
 src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 
+<link rel="stylesheet" href="css/revisi.css">
 </head>
 
 <body>
 
-<header>
-
-<nav class="navbar">
-
-<div class="logo">
-
-🌋 LITHOSPHARE
-
-</div>
-
-<ul>
-
-<li><a href="index.html">Beranda</a></li>
-
-<li><a href="subduksi.html">Zona Subduksi</a></li>
-
-</ul>
-
-</nav>
-
-</header>
+<header class="ls-header"><nav class="navbar ls-nav" aria-label="Navigasi utama"><a href="index.html" class="logo">LITHOSPHARE</a><button class="ls-menu-toggle" type="button" aria-expanded="false" aria-controls="ls-nav-links">Menu ☰</button><ul id="ls-nav-links"><li><a href="index.html">Beranda</a></li><li><a href="konsep-dasar.html">Konsep Dasar</a></li><li><a href="gunung-api.html">Gunung Api</a></li><li><a href="subduksi.html" class="active" aria-current="page">Zona Subduksi</a></li><li><a href="tntbs.html">TNBTS</a></li><li><a href="tas.html">Kit Geologi</a></li><li><a href="au.html">Alternative Universe</a></li><li><a href="quiz.html">Quiz</a></li></ul></nav></header>
 
 <section style="padding-top:140px;width:90%;margin:auto;">
 
@@ -256,14 +237,14 @@ Model 3D Interaktif Zona Subduksi
             <i>Tectonics of the Indonesian region</i>
             (U.S. Geological Survey Professional Paper 1078).
             U.S. Geological Survey.
-            https://doi.org/10.3133/pp1078
+            <a href="https://doi.org/10.3133/pp1078" target="_blank" rel="noopener noreferrer">https://doi.org/10.3133/pp1078</a>
         </p>
 
         <p>
             Katili, J. A. (1975).
             Volcanism and plate tectonics in the Indonesian island arcs.
             <i>Tectonophysics, 26</i>(3–4), 165–188.
-            https://doi.org/10.1016/0040-1951(75)90088-8
+            <a href="https://doi.org/10.1016/0040-1951(75)90088-8" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/0040-1951(75)90088-8</a>
         </p>
 
         <p>
@@ -307,7 +288,8 @@ Model 3D Interaktif Zona Subduksi
 
     </main>
 
-    <footer>
+    <section class="ls-panel ls-references"><h2>Referensi materi</h2><p>Sumber bacaan pendukung untuk memperdalam konsep pada halaman ini.</p><ul><li><a href="https://pubs.usgs.gov/gip/volc/tectonics.html" target="_blank" rel="noopener noreferrer">USGS — Volcanoes: Plate-Tectonics Theory</a></li><li><a href="https://pubs.usgs.gov/gip/dynamic/tectonic.html" target="_blank" rel="noopener noreferrer">USGS — What is a tectonic plate?</a></li></ul></section>
+<footer>
 
         <p>
             © 2026 LITHOSPHARE — Media Pembelajaran Geografi
@@ -317,6 +299,7 @@ Model 3D Interaktif Zona Subduksi
 
 <script src="js/script.js"></script>
 
+<script src="js/revisi.js"></script>
 </body>
 
 </html>

@@ -13,31 +13,12 @@
 <script type="module"
 src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 
+<link rel="stylesheet" href="css/revisi.css">
 </head>
 
 <body>
 
-<header>
-
-<nav class="navbar">
-
-<div class="logo">
-
-🌋 LITHOSPHARE
-
-</div>
-
-<ul>
-
-<li><a href="index.html">Beranda</a></li>
-
-<li><a href="tas.html">Kit Geologi</a></li>
-
-</ul>
-
-</nav>
-
-</header>
+<header class="ls-header"><nav class="navbar ls-nav" aria-label="Navigasi utama"><a href="index.html" class="logo">LITHOSPHARE</a><button class="ls-menu-toggle" type="button" aria-expanded="false" aria-controls="ls-nav-links">Menu ☰</button><ul id="ls-nav-links"><li><a href="index.html">Beranda</a></li><li><a href="konsep-dasar.html">Konsep Dasar</a></li><li><a href="gunung-api.html">Gunung Api</a></li><li><a href="subduksi.html">Zona Subduksi</a></li><li><a href="tntbs.html">TNBTS</a></li><li><a href="tas.html" class="active" aria-current="page">Kit Geologi</a></li><li><a href="au.html">Alternative Universe</a></li><li><a href="quiz.html">Quiz</a></li></ul></nav></header>
 
 <section style="padding-top:140px;width:90%;margin:auto;">
 
@@ -354,7 +335,8 @@ Geological Fieldwork Equipment 3D Model
 
     </main>
 
-    <footer>
+    <section class="ls-panel ls-references"><h2>Referensi materi</h2><p>Sumber bacaan pendukung untuk memperdalam konsep pada halaman ini.</p><ul><li><a href="https://www.usgs.gov/centers/central-energy-resources-science-center/science/world-geologic-maps" target="_blank" rel="noopener noreferrer">USGS — World Geologic Maps</a></li><li><a href="https://pubs.usgs.gov/publication/fs03501" target="_blank" rel="noopener noreferrer">USGS — Finding Your Way with Map and Compass</a></li></ul></section>
+<footer>
 
         <p>
             © 2026 LITHOSPHARE — Media Pembelajaran Geografi
@@ -364,6 +346,7 @@ Geological Fieldwork Equipment 3D Model
 
 <script src="js/script.js"></script>
 
+<script src="js/revisi.js"></script>
 </body>
 
 </html>

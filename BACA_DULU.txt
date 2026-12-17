@@ -1,0 +1,25 @@
+REVISI MEDIA LITHOSPHARE — PAKET KODE
+Tanggal penyempurnaan: Desember 2026
+
+PENTING: Paket ini bukan website mandiri. Gunakan bersama folder asli dari LithoSphare(1).zip.
+1. Ekstrak ZIP asli. Buat salinan folder LithoSphare untuk cadangan sebelum menimpa file.
+2. Ekstrak paket revisi ini. Salin semua isi folder LithoSphare_revisi_kode ke dalam folder LithoSphare asli (bukan sebagai subfolder).
+3. Jika Windows meminta konfirmasi, pilih Replace the files in the destination.
+4. Jangan hapus folder models, videos, qr, images atau folder .git yang sudah ada di proyek asli.
+5. Buka folder LithoSphare di VS Code, jalankan dengan Live Server atau server HTTP lokal. Perlu koneksi internet untuk model-viewer, font, dan tautan eksternal.
+6. Uji beranda dengan lebar layar HP; buka menu dan semua halaman; pada model 3D tunggu hingga dimuat, lalu uji tombol rotasi, sudut pandang, zoom, reset. Kontrol tersebut bukan kontrol Assemblr AR eksternal.
+7. Tandai materi selesai, kembali ke beranda, periksa progres. Kerjakan kuis, periksa skor dan pembahasan. Progres disimpan lokal pada browser; bukan sistem pengumpulan data penelitian.
+8. Uji tautan AU X dan Privatter+, serta QR/AR pada perangkat yang sesuai. Jika hasilnya sesuai, ambil tangkapan layar hasil revisi untuk Bab 4.3.
+9. Jangan unggah ke GitHub sebelum pengujian. Simpan versi uji coba penelitian sebagai arsip terpisah.
+
+PERUBAHAN
+- Beranda dan menu responsif, semua kartu materi dapat diklik.
+- Referensi online tambahan per halaman; daftar pustaka asli tetap dipertahankan.
+- Jalur belajar dengan penanda selesai dan progres 7 tahap. Akses tetap terbuka; bukan penguncian wajib per tahap.
+- Kuis latihan mandiri 12 soal dengan pembahasan; bukan instrumen asli penelitian. Google Forms lama tetap ada pada ZIP cadangan.
+- Kontrol 3D di website untuk empat model asli.
+- Tautan Thread X dan Privatter+ diperbarui; cover yang sudah diberikan dimasukkan; cuplikan chat yang tidak ada di ZIP diganti ringkasan berlabel.
+- Tidak ada penambahan GLB baru; siapkan model tambahan secara terpisah.
+- Pemeriksaan sintaks JavaScript dan jalur aset lokal HTML telah dilakukan. Uji browser, perangkat, AR, akses eksternal, dan atribusi aset visual belum selesai.
+
+CATATAN: Pengembangan ini merupakan penyempurnaan pascauji coba, bukan fitur yang dianggap sudah digunakan saat pengambilan data.

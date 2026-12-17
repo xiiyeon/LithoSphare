@@ -4,7 +4,8 @@ window.addEventListener("load",()=>{
 
 setTimeout(()=>{
 
-document.getElementById("loading").style.opacity="0";
+if (!document.getElementById("loading")) return;
+ document.getElementById("loading").style.opacity="0";
 
 document.getElementById("loading").style.transition=".6s";
 
@@ -287,11 +288,11 @@ const latitudeCharacters = [
         alt: "Jenandra Kalean Sudiro"
     },
     {
-        name: "Naufan Nayaka",
+        name: "Naufal Nayaka",
         role: "Geography Education Student",
         campus: "Universitas Negeri Mandala",
         image: "images/naufan.png",
-        alt: "Naufan Nayaka"
+        alt: "Naufal Nayaka"
     }
 ];
 

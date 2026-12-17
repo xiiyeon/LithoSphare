@@ -1,234 +1,132 @@
 <!DOCTYPE html>
+
 <html lang="id">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Alternative Universe | LITHOSPHARE</title>
-
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alternative Universe | LITHOSPHARE</title>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/revisi.css" rel="stylesheet"/>
 </head>
-
 <body>
-
-    <header>
-        <nav class="navbar">
-
-            <div class="logo">
-                🌋 LITHOSPHARE
-            </div>
-
-            <ul>
-                <li><a href="index.html">Beranda</a></li>
-                <li><a href="au.html" class="active">Alternative Universe</a></li>
-            </ul>
-
-        </nav>
-    </header>
-
-
-    <main class="latitude-page">
-
-        <!-- HEADER -->
-        <section class="latitude-hero">
-
-            <span class="latitude-book-label">
+<header class="ls-header"><nav aria-label="Navigasi utama" class="navbar ls-nav"><a aria-label="LithoSphare" class="logo ls-brand-wordmark" href="index.html"><span class="ls-wordmark-litho">Litho</span><span class="ls-wordmark-sphare">Sphare</span></a><button aria-controls="ls-nav-links" aria-expanded="false" class="ls-menu-toggle" type="button">Menu ☰</button><ul id="ls-nav-links"><li><a href="index.html">Beranda</a></li><li><a href="konsep-dasar.html">Konsep Dasar</a></li><li><a href="gunung-api.html">Gunung Api</a></li><li><a href="subduksi.html">Zona Subduksi</a></li><li><a href="tntbs.html">TNBTS</a></li><li><a href="tas.html">Kit Geologi</a></li><li><a aria-current="page" class="active" href="au.html">Alternative Universe</a></li><li><a href="quiz.html">Quiz</a></li></ul></nav></header>
+<main class="latitude-page">
+<!-- HEADER -->
+<section class="latitude-hero">
+<span class="latitude-book-label">
                 BOOK I
             </span>
-
-            <h1>Latitude 7°</h1>
-
-            <p>
+<h1>Latitude 7°</h1>
+<p>
                 Some coordinates should never exist.
             </p>
-
-            <div class="latitude-genres">
-                <span>Science Fiction</span>
-                <span>Slice of Life</span>
-                <span>Mystery</span>
-            </div>
-
-        </section>
-
-
-        <!-- EMPAT CARD -->
-        <section class="latitude-grid">
-
-            <!-- 1. PREVIEW AU -->
-            <article class="latitude-card latitude-cover-card">
-
-                <div class="latitude-card-heading">
-                    <span>01</span>
-                    <h2>Story Preview</h2>
-                </div>
-
-                <img
-                    src="images/latitude7-cover.png"
-                    alt="Preview Latitude 7°"
-                    class="latitude-cover-image">
-
-                <div class="latitude-cover-text">
-
-                    <h3>Latitude 7°</h3>
-
-                    <p>
-                        A coordinate that was never supposed to exist.
-                    </p>
-
-                </div>
-
-            </article>
-
-
-            <!-- 2. PREVIEW CHAT -->
-            <article class="latitude-card">
-
-                <div class="latitude-card-heading">
-                    <span>02</span>
-                    <h2>Conversation Preview</h2>
-                </div>
-
-                <div class="latitude-chat-frame">
-
-                    <img
-                        src="images/latitude7-chat.png"
-                        alt="Cuplikan percakapan Latitude 7°"
-                        class="latitude-chat-image">
-
-                </div>
-
-            </article>
-
-
-            <!-- 3. LINK THREAD X -->
-            <article class="latitude-card latitude-thread-card">
-
-                <div class="latitude-card-heading">
-                    <span>03</span>
-                    <h2>Read the Story</h2>
-                </div>
-
-                <div class="latitude-thread-content">
-
-                    <div class="latitude-x-icon">
+<div class="latitude-genres">
+<span>Science Fiction</span>
+<span>Slice of Life</span>
+<span>Mystery</span>
+</div>
+</section>
+<!-- EMPAT CARD -->
+<p class="ls-au-scroll-hint">Geser ke samping untuk melihat panel berikutnya.</p>
+<section class="latitude-grid">
+<!-- 1. PREVIEW AU -->
+<article class="latitude-card latitude-cover-card"><div class="latitude-card-heading"><span>01</span><h2>Story Preview</h2></div>
+<div class="ls-story-excerpt">
+<h3>Beneath the Surface</h3>
+<p><em>Widodaren, 03:17 AM.</em></p>
+<p>Untuk pertama kali di sepanjang kariernya, Jenandra berharap seseorang dari tim manajemennya menelepon dan memarahinya karena tidak mengikuti <em>schedule</em>.</p>
+<p><em>Masih sama.</em></p>
+<a class="latitude-thread-button ls-story-link" href="https://privatter.me/page/6b2127e96ae24" rel="noopener noreferrer" target="_blank">Read Beneath the Surface →</a>
+</div><div class="latitude-cover-text ls-story-footer"><h3>Latitude 7°</h3><p>A coordinate that was never supposed to exist.</p></div></article>
+<!-- 2. PREVIEW CHAT -->
+<article class="latitude-card">
+<div class="latitude-card-heading">
+<span>02</span>
+<h2>Conversation Preview</h2>
+</div>
+<div class="ls-chat-shell">
+<div class="ls-chat-image-row">
+<div class="latitude-chat-frame"><div aria-label="Galeri percakapan Latitude 7 derajat" class="ls-chat-gallery">
+<div class="ls-chat-gallery-stage" id="ls-chat-scroll-stage" tabindex="0" aria-label="Tangkapan layar utuh, geser vertikal bila perlu">
+<img alt="Percakapan Naufal dan Haikal" id="ls-chat-shot" src="images/chat/naufal-haikal.jpg"/>
+</div>
+</div></div>
+<div class="ls-chat-scroll-rail">
+<input class="ls-chat-external-scroll" type="range" min="0" max="1000" step="1" value="0" aria-label="Gulir percakapan" aria-controls="ls-chat-scroll-stage" disabled />
+</div>
+</div>
+<div class="ls-chat-controls">
+<div aria-label="Pilih tangkapan layar" class="ls-chat-dots"></div>
+<button class="ls-chat-pause" type="button" aria-label="Jeda slide otomatis" title="Jeda slide otomatis">Ⅱ</button>
+</div>
+</div>
+</article>
+<!-- 3. LINK THREAD X -->
+<article class="latitude-card latitude-thread-card">
+<div class="latitude-card-heading">
+<span>03</span>
+<h2>Read the Story</h2>
+</div>
+<div class="latitude-thread-content">
+<div class="latitude-x-icon">
                         𝕏
                     </div>
-
-                    <p>
-                        Follow the complete thread and uncover what happened
-                        at the seventh latitude.
+<p>
+                        Follow the complete thread and uncover what happened at <strong><em>Latitude 7°</em></strong>.
                     </p>
-
-                    <a
-                        href="LINK_THREAD_X_KAMU"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="latitude-thread-button">
+<a class="latitude-thread-button" href="https://s.id/Latitude7" rel="noopener noreferrer" target="_blank">
                         Read on X →
                     </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- 4. SLIDER KARAKTER -->
-            <article class="latitude-card latitude-character-card">
-
-                <div class="latitude-card-heading">
-                    <span>04</span>
-                    <h2>Characters</h2>
-                </div>
-
-                <div class="latitude-character-slider">
-
-                    <button
-                        id="latitude-prev-character"
-                        class="latitude-character-arrow"
-                        type="button"
-                        aria-label="Karakter sebelumnya">
+</div>
+</article>
+<!-- 4. SLIDER KARAKTER -->
+<article class="latitude-card latitude-character-card">
+<div class="latitude-card-heading">
+<span>04</span>
+<h2>Characters</h2>
+</div>
+<div class="latitude-character-slider">
+<button aria-label="Karakter sebelumnya" class="latitude-character-arrow" id="latitude-prev-character" type="button">
                         ‹
                     </button>
-
-                    <div class="latitude-character-display">
-
-                        <div class="latitude-character-image-wrap">
-
-                            <img
-                                id="latitude-character-image"
-                                src="images/jenandra.png"
-                                alt="Jenandra"
-                                class="latitude-character-image">
-
-                        </div>
-
-                        <div class="latitude-character-info">
-
-                            <span id="latitude-character-number">
+<div class="latitude-character-display">
+<div class="latitude-character-image-wrap">
+<img alt="Jenandra" class="latitude-character-image" id="latitude-character-image" src="images/jenandra.png"/>
+</div>
+<div class="latitude-character-info">
+<span id="latitude-character-number">
                                 01 / 02
                             </span>
-
-                            <h3 id="latitude-character-name">
+<h3 id="latitude-character-name">
                                 Jenandra Kalean Sudiro
                             </h3>
-
-                            <p id="latitude-character-role">
+<p id="latitude-character-role">
                                 Musician, Songwriter
                             </p>
-
-                            <small id="latitude-character-campus">
+<small id="latitude-character-campus">
                                 Zenith Records
                             </small>
-
-                        </div>
-
-                    </div>
-
-                    <button
-                        id="latitude-next-character"
-                        class="latitude-character-arrow"
-                        type="button"
-                        aria-label="Karakter berikutnya">
+</div>
+</div>
+<button aria-label="Karakter berikutnya" class="latitude-character-arrow" id="latitude-next-character" type="button">
                         ›
                     </button>
-
-                </div>
-
-                <div class="latitude-character-dots">
-
-                    <button
-                        class="latitude-character-dot active"
-                        type="button"
-                        data-character-index="0"
-                        aria-label="Tampilkan Jenandra">
-                    </button>
-
-                    <button
-                        class="latitude-character-dot"
-                        type="button"
-                        data-character-index="1"
-                        aria-label="Tampilkan Naufan">
-                    </button>
-
-                </div>
-
-            </article>
-
-         </section>
-
-    </main>
-
-    <footer>
-
-        <p>
+</div>
+<div class="latitude-character-dots">
+<button aria-label="Tampilkan Jenandra" class="latitude-character-dot active" data-character-index="0" type="button">
+</button>
+<button aria-label="Tampilkan Naufal" class="latitude-character-dot" data-character-index="1" type="button">
+</button>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<p>
             © 2026 LITHOSPHARE — Media Pembelajaran Geografi
         </p>
-
-    </footer>
-
+</footer>
 <script src="js/script.js"></script>
-
+<script src="js/revisi.js"></script>
 </body>
-
 </html>

@@ -1,0 +1,16 @@
+UPDATE QR AR LITHOSPHARE
+1. Ekstrak ZIP ini.
+2. Salin seluruh isi folder hasil ekstrak (qr, css, js) ke folder website yang sudah direvisi.
+3. Pilih Replace jika diminta.
+4. Refresh browser dengan Ctrl+F5. Uji empat halaman AR.
+QR tema menggunakan putih #FFFFFF di atas navy #08111F.
+Nama file QR tetap sama agar halaman lama langsung menggunakan gambar baru.
+Jika pemindai HP tidak mendukung QR warna terbalik, klik QR standar atau Buka AR.
+Semua isi QR dibandingkan dengan kode asli. Versi tema terbaca setelah inversi warna;
+versi standar terbaca langsung pada pemindai perangkat lunak.
+Pengujian kamera HP dan akses halaman Assemblr belum dilakukan.
+
+gunung.png: https://asblr.com/qCG7YCp | inverted verification PASS | standard original and 240px PASS
+kit-geologi.png: https://asblr.com/vOZ6kUG | inverted verification PASS | standard original and 240px PASS
+subduksi.png: https://asblr.com/tcCV47U | inverted verification PASS | standard original and 240px PASS
+tntbs.png: https://asblr.com/cRBFemP | inverted verification PASS | standard original and 240px PASS

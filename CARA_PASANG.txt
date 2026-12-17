@@ -1,0 +1,1 @@
+Ekstrak ZIP, salin seluruh isinya ke folder website LithoSphare yang sudah direvisi, pilih Replace, lalu Ctrl+F5. Indikator slide dan tombol jeda berada di bawah kotak gelap; scrollbar di sisi luar kanan tidak mengurangi lebar gambar. Screenshot asli tetap utuh.
